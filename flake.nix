@@ -20,6 +20,10 @@
       url = "github:nix-community/nixvim";
     };
 
+    luciole = {
+      url = "github:noctalia-dev/luciole";
+    };
+
   };
 
   outputs =
@@ -28,6 +32,7 @@
       home-manager,
       stylix,
       nixvim,
+      luciole,
       ...
     }@inputs:
     let
@@ -91,6 +96,7 @@
             homePath
             stylix.homeModules.stylix
             nixvim.homeModules.nixvim
+            luciole.homeModules.default
           ];
         };
 
