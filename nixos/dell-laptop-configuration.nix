@@ -30,6 +30,7 @@
     ./generic/nix-services/printing.nix
     ./generic/nix-services/pipewire.nix
     ./generic/nix-services/tlp.nix
+    ./generic/nix-services/gfvs.nix
     ./generic/wireshark.nix
     ./generic/firewall.nix
   ];
