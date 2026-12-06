@@ -1,7 +1,7 @@
-{pkgs, ...}: {
+{ pkgs, ... }: {
   programs.nixvim = {
     enable = true;
 
-    imports = [./config];
+    imports = [ ./config ];
   };
 }

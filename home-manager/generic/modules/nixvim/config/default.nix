@@ -26,7 +26,6 @@ _: {
     ./plugins/editor/smartcolumn.nix
     ./plugins/editor/cursorline.nix
     ./plugins/editor/actions-preview.nix
-    ./plugins/editor/leap.nix
 
     # UI plugins
     ./plugins/ui/bufferline.nix
