@@ -14,6 +14,8 @@ let
         ifoddpage
         relsize
         algorithm2e
+        inconsolata
+        upquote
       ]
     )
   );
