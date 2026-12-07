@@ -11,8 +11,12 @@
       pkgs.xdg-desktop-portal-gtk
     ];
 
-    config.common = {
-      default = [ "gtk" ];
+    config.niri = {
+      default = [
+        "gtk"
+        "gnome"
+        "wlr"
+      ];
       "org.freedesktop.impl.portal.FileChooser" = [
         "luciole"
         "gtk"
